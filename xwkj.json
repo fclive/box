@@ -1,20 +1,19 @@
-// https://fclive.github.io/box/jar/kjtw-mod.jar
-//https://pub.fcapp.indevs.in/mi/box-bak/xwkj.json
-//https://fclive.github.io/box/xwkj.json
 {
-  "remark": "【spider已替换为绝对路径】",
   "spider": "https://fclive.github.io/box/jar/kjtw-mod.jar",
   "logo": "https://7337.kstore.vip/xw/dong.gif",
   "warningText": "声明：资源来自网络，无盈利，所有内容仅供学习测试使用，请勿用于违法及商业用途，请勿付费购买，测试之后请自行删除]",
   "sites": [
     {
+      "name": "星微汇｜仅限测试试用，禁止传播贩卖(1122更)",
       "key": "Douban",
-      "name": "🍀豆瓣", #东篱  草料2
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1118/00/6980f62a2cdf47dc996d3c81e041fb83.png",
       "type": 3,
-      "api": "csp_Douban",
+      "api": "csp_DoubanAmns",
+      "jar": "https://7337.kstore.vip/xw/js/aw.png",
+      "indexs": 1,
       "searchable": 0,
-      "filterable": 1
+      "quickSearch": 0,
+      "changeable": 1,
+      "ext": "Douban"
     },
     {
       "key": "配置中心",
@@ -66,7 +65,7 @@
       "key": "央库云",
       "name": "🥇央视🔹大全",
       "type": 3,
-      "api": "https://7337.kstore.vip/xw/py/%E5%A4%AE%E5%BA%93%E4%BA%91.py",
+      "api": "https://7337.kstore.vip/xw/py/央库云.py",
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
@@ -77,7 +76,7 @@
       "key": "央视影视",
       "name": "🥇央视🔹栏目",
       "type": 3,
-      "api": "https://7337.kstore.vip/xw/py/%E5%A4%AE%E8%A7%86%E5%BD%B1%E8%A7%86.py",
+      "api": "https://7337.kstore.vip/xw/py/央视影视.py",
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
@@ -135,7 +134,7 @@
       "key": "南瓜JS",
       "name": "☀南瓜🔹秒播",
       "type": 3,
-      "api": "https://7337.kstore.vip/xw/py/%E5%8D%97%E7%93%9C%E5%BD%B1%E8%A7%86.js",
+      "api": "https://7337.kstore.vip/xw/py/南瓜影视.js",
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
@@ -178,7 +177,7 @@
       "key": "cat_荐片app",
       "name": "☀荐片🔹蓝光",
       "type": 3,
-      "api": "https://7337.kstore.vip/xw/js/cat_%E8%8D%90%E7%89%87app.js",
+      "api": "https://7337.kstore.vip/xw/js/cat_荐片app.js",
       "ext": {
         "host": "https://api.ztcgi.com",
         "catesSet": "电影&电视剧&综艺&动漫&纪录片",
@@ -479,7 +478,7 @@
       "key": "cat_旺旺网",
       "name": "☀旺旺🔹视频",
       "type": 3,
-      "api": "https://7337.kstore.vip/xw/js/%E6%97%BA%E6%97%BA.js",
+      "api": "https://7337.kstore.vip/xw/js/旺旺.js",
       "style": {
         "type": "rect",
         "ratio": 1
@@ -490,7 +489,7 @@
       "key": "cat_优夏网",
       "name": "☀游侠🔹视频",
       "type": 3,
-      "api": "https://7337.kstore.vip/xw/js/%E4%BC%98%E5%A4%8F.js",
+      "api": "https://7337.kstore.vip/xw/js/优夏.js",
       "style": {
         "type": "rect",
         "ratio": 1
@@ -505,13 +504,13 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://7337.kstore.vip/xw/lib/%E5%86%9C%E6%B0%91%E5%BD%B1%E8%A7%86.json"
+      "ext": "https://7337.kstore.vip/xw/lib/农民影视.json"
     },
     {
       "key": "cat_非凡网",
       "name": "☀非凡🔹影視",
       "type": 3,
-      "api": "https://7337.kstore.vip/xw/js/%E9%9D%9E%E5%87%A1.js",
+      "api": "https://7337.kstore.vip/xw/js/非凡.js",
       "style": {
         "type": "rect",
         "ratio": 1
@@ -531,7 +530,7 @@
       "key": "cat_剧迷网",
       "name": "☀剧迷🔹视频",
       "type": 3,
-      "api": "https://7337.kstore.vip/xw/js/%E9%AB%98%E6%B8%85%E5%89%A7%E8%BF%B7.js",
+      "api": "https://7337.kstore.vip/xw/js/高清剧迷.js",
       "style": {
         "type": "rect",
         "ratio": 1
@@ -542,7 +541,7 @@
       "key": "cat_骚火",
       "name": "☀骚火🔹视频",
       "type": 3,
-      "api": "https://7337.kstore.vip/xw/js/cat_%E9%AA%9A%E7%81%AB.js",
+      "api": "https://7337.kstore.vip/xw/js/cat_骚火.js",
       "style": {
         "type": "rect",
         "ratio": 1
@@ -588,7 +587,7 @@
       "key": "cat_永乐网",
       "name": "☀永乐🔹视频",
       "type": 3,
-      "api": "https://7337.kstore.vip/xw/js/%E6%B0%B8%E4%B9%90%E8%A7%86%E9%A2%91.js",
+      "api": "https://7337.kstore.vip/xw/js/永乐视频.js",
       "style": {
         "type": "rect",
         "ratio": 1
@@ -679,7 +678,7 @@
       "type": 3,
       "jar": "https://7337.kstore.vip/xw/lib/jp.png",
       "api": "https://7337.kstore.vip/xw/js/drpy2.min.js",
-      "ext": "https://7337.kstore.vip/xw/js/%E8%85%BE%E8%85%BE.js"
+      "ext": "https://7337.kstore.vip/xw/js/腾腾.js"
     },
     {
       "key": "奇奇",
@@ -687,7 +686,7 @@
       "type": 3,
       "jar": "https://7337.kstore.vip/xw/lib/jp.png",
       "api": "https://7337.kstore.vip/xw/js/drpy2.min.js",
-      "ext": "https://7337.kstore.vip/xw/js/%E5%A5%87%E5%A5%87.js"
+      "ext": "https://7337.kstore.vip/xw/js/奇奇.js"
     },
     {
       "key": "果果",
@@ -695,7 +694,7 @@
       "type": 3,
       "jar": "https://7337.kstore.vip/xw/lib/jp.png",
       "api": "https://7337.kstore.vip/xw/js/drpy2.min.js",
-      "ext": "https://7337.kstore.vip/xw/js/%E6%9E%9C%E6%9E%9C.js"
+      "ext": "https://7337.kstore.vip/xw/js/果果.js"
     },
     {
       "key": "酷酷",
@@ -703,7 +702,7 @@
       "type": 3,
       "jar": "https://7337.kstore.vip/xw/lib/jp.png",
       "api": "https://7337.kstore.vip/xw/js/drpy2.min.js",
-      "ext": "https://7337.kstore.vip/xw/js/%E9%85%B7%E9%85%B7.js"
+      "ext": "https://7337.kstore.vip/xw/js/酷酷.js"
     },
     {
       "key": "玩耦",
@@ -939,7 +938,7 @@
       "key": "cat体育聚合",
       "name": "⚽聚合🔹球赛",
       "type": 3,
-      "api": "https://7337.kstore.vip/xw/js/%E4%BD%93%E8%82%B2%E8%81%9A%E5%90%88.js",
+      "api": "https://7337.kstore.vip/xw/js/体育聚合.js",
       "style": {
         "type": "rect",
         "ratio": 1
@@ -950,7 +949,7 @@
       "key": "py_咖啡直播",
       "name": "⚽咖啡🔹球赛",
       "type": 3,
-      "api": "https://7337.kstore.vip/xw/py/%E5%92%96%E5%95%A1%E7%9B%B4%E6%92%AD.py",
+      "api": "https://7337.kstore.vip/xw/py/咖啡直播.py",
       "style": {
         "type": "list"
       },
@@ -962,7 +961,7 @@
       "key": "cat蜘蛛体育",
       "name": "⚽蜘蛛🔹球赛",
       "type": 3,
-      "api": "https://7337.kstore.vip/xw/js/%E8%9C%98%E8%9B%9B%E4%BD%93%E8%82%B2.js",
+      "api": "https://7337.kstore.vip/xw/js/蜘蛛体育.js",
       "style": {
         "type": "rect",
         "ratio": 1
