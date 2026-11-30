@@ -1,4 +1,6 @@
 // https://fclive.github.io/box/jar/kjtw-mod.jar
+//https://pub.fcapp.indevs.in/mi/box-bak/xwkj.json
+//https://fclive.github.io/box/xwkj.json
 {
   "remark": "【spider已替换为绝对路径】",
   "spider": "https://fclive.github.io/box/jar/kjtw-mod.jar",
@@ -8,14 +10,11 @@
     {
       "name": "星微汇｜仅限测试试用，禁止传播贩卖(1122更)",
       "key": "Douban",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1118/00/6980f62a2cdf47dc996d3c81e041fb83.png",
       "type": 3,
-      "api": "csp_DoubanAmns",
-      "jar": "https://jar.fctv.indevs.in/aowu.jar",
-      "indexs": 1,
+      "api": "csp_Douban",
       "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 1,
-      "ext": "Douban"
+      "filterable": 1
     },
     {
       "key": "配置中心",
