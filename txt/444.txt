@@ -1,8 +1,9 @@
 // ============================================
-// 📺聚合直播线路 | 共计 6130 条 | 更新: 2026-09-25 01:35:13
+// 📺聚合直播线路 | 共计 6130 条 | 更新: 2026-09-25 01:35:13  
 // ============================================
 
 燃舞频道,#genre#
+Movie Music,https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/dee3e3af-2706-3e77-a952-91b99f6d1819/5711200/manifest.m3u8
 燃舞蹈-福星 - 燃舞女神热舞不断,http://nas.jqcykj.com:88/yy?id=22490906
 婉伊依 - 挑战30天不停播,http://nas.jqcykj.com:88/yy?id=1383545408
 沈薇薇 - 燃舞小薇薇,http://nas.jqcykj.com:88/yy?id=1383543880
